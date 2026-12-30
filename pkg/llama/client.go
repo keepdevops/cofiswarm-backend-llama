@@ -1,5 +1,4 @@
-// Package llama is a thin HTTP client for a llama-server OpenAI-compatible endpoint
-// (Go port of cofiswarm_backend_llama.client.LlamaClient). Coexists with the Python client.
+// Package llama is a thin HTTP client for a llama-server OpenAI-compatible endpoint.
 package llama
 
 import (
@@ -20,7 +19,7 @@ type Client struct {
 	http    *http.Client
 }
 
-// New returns a client (defaults: 127.0.0.1:8080, 120s timeout — matching LlamaClient).
+// New returns a client (defaults: 127.0.0.1:8080, 120s timeout).
 func New(host string, port int) *Client {
 	if host == "" {
 		host = "127.0.0.1"
