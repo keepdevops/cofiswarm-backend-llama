@@ -142,7 +142,6 @@ Per-request overrides on `GenerateStream`: `req.MaxTokens` / `req.Temperature` w
 - **`NewBackend(..., temperature=0)` treats `0` as “use 0.2”**; same for zero `req.Temperature` / `req.MaxTokens` inside `GenerateStream`.
 - **`Backend.GenerateStream` does not send default stop sequences** unless `req.Stop` is set; `Client.Chat` always sends its fixed stop list (including an empty string).
 - **`spec/`** holds C++ reference material (`inference_backend.h`, HTTP complete reference, and a large `streaming.md` that is actually C++ stream helpers). It is **not built or imported** by the Go module.
-- Package comments still mention a historical Python `LlamaClient`; **Python was removed** from this repo (Go-only).
 - **No GitHub Actions workflow** in-tree (removed earlier).
 
 ## License
